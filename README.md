@@ -1,1 +1,0 @@
-https://nastya-cr.github.io/zakrivayuschiy-teg-ad/
